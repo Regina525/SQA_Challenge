@@ -1,0 +1,14 @@
+# Pytest - framework principal para testes automatizados
+pytest
+
+# Requests - biblioteca para realizar chamadas HTTP à API
+requests
+
+# Allure Pytest - para gerar relatórios detalhados de execução dos testes
+allure-pytest
+
+# Openpyxl - para manipulação de arquivos Excel (TestPlan e BugReport)
+openpyxl
+
+# python-docx - para manipulação de arquivos Word (TestStrategy)
+python-docx
